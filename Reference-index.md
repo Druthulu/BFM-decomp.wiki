@@ -67,7 +67,7 @@ in the Archive index, not here. The conventions behind this page: [Docs and scra
 | [`gen2-mips-matching-model.md`](https://github.com/Druthulu/BFM-decomp/blob/main/docs/gen2-mips-matching-model.md) | The design and every measurement behind that write-up. | By section. | authored |
 | [`community-matching-model-plan.md`](https://github.com/Druthulu/BFM-decomp/blob/main/docs/community-matching-model-plan.md) | The parked plan to publish the drafter's weights and dataset (waits on a licensing decision). | Read whole. | authored |
 | [`decompme-preset.md`](https://github.com/Druthulu/BFM-decomp/blob/main/docs/decompme-preset.md) | The decomp.me preset for the pinned compiler, its local proof, and the post-flip request procedure. | §5 for the procedure. | authored |
-| [`outreach/`](https://github.com/Druthulu/BFM-decomp/tree/main/docs/outreach) | The notes to neighbouring projects, written for the maintainer to send after the flip. | Read whole. | authored |
+| outreach notes (not in the tree since 2026-09-08) | The notes to neighbouring projects were sent in Phase 34 — the Archipelago issue, the decomp.me preset request, the tools announcement; the drafts stay on the maintainer's machine. | The outcomes and URLs are in `SETUP.md` §6.5 and its P33 E2 / D1–D3 sections. | authored |
 
 ## The record
 
@@ -90,5 +90,5 @@ in the Archive index, not here. The conventions behind this page: [Docs and scra
 | [`struct-core-pivot.md`](https://github.com/Druthulu/BFM-decomp/blob/main/docs/struct-core-pivot.md) | What struct recovery can and cannot do for matching — the Phase-16 wall and the pivot. | Read whole. | authored |
 | [`wall-taxonomy.md`](https://github.com/Druthulu/BFM-decomp/blob/main/docs/wall-taxonomy.md) | The census of residual stubs by blocker class, validated against the bytes. | By class. | authored from `tools/wall_taxonomy.py` |
 
-Not listed: `docs/wiki/` and `docs/how-to-ai-decomp/` are this wiki's sources; `docs/sunset/` is the archive, indexed by
-the [Archive index](Archive-index).
+Not listed: `docs/wiki/` and `docs/how-to-ai-decomp/` are this wiki's sources; the documents retired at Phase 33.5 are not
+in the tree (removed at Phase 34, 2026-09-08) and are recorded, one row each, in the [Archive index](Archive-index).
